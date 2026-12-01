@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar v10 — pre-token protocols ranked by implied value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">TOKEN RADAR v10 &middot; SEALED SNAPSHOT 14 NOV 2026 &middot; 758 PROTOCOLS</p>
+    <h1>Which pre-token protocol is worth farming next?</h1>
+    <p class="lede">Every protocol DefiLlama tracks, ranked by what its launch would be worth — priced from a
+    curve fitted on the protocols that already trade, tested twice held-out, with the odds of a
+    launch taken from the peers&rsquo; own record and a costed farm plan for each one.</p>
+    <div id="integrity" class="strip" aria-label="Integrity checks"></div>
+    <div id="kpi" class="kpi" aria-label="Key figures"></div>
+  </div>
+</header>
+<main class="wrap">
+  <nav id="lanes" class="lanes" aria-label="Lanes"></nav>
+  <div id="toolbar" class="toolbar">
+    <input id="q" type="search" placeholder="Search name or slug&hellip;" aria-label="Search protocols">
+    <select id="cat" aria-label="Filter by category"><option value="">All categories</option></select>
+    <select id="verdict" aria-label="Filter by verdict">
+      <option value="">All verdicts</option><option>FARM</option><option>THIN</option><option>SKIP</option>
+    </select>
+    <span id="count" class="count" aria-live="polite"></span>
+  </div>
+  <section id="view" aria-live="polite"></section>
+  <section id="allocator" class="card"></section>
+  <section id="method" class="card"></section>
+  <footer class="foot">
+    <p>Built offline from the sealed snapshot: no network, no live prices, no hand-kept list of
+    names. The board ranks by implied value; the page may sort the same rows any way a reader
+    likes. Farm plans are estimates for research, not financial advice — check the protocol&rsquo;s
+    own page before you move funds, and never pay to claim.</p>
+  </footer>
+</main>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
